@@ -1,0 +1,162 @@
+
+
+
+/*---PARALLAX---*/
+
+.parallax {
+    background-image:url('/LABORATORY SAMPLE TRACKER/assets/img/parallax.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.bgblack{
+    background-color:rgba(0, 0, 0, 0.5);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    
+    
+}
+
+/*---HEADER---*/
+
+header{
+    text-align: center;
+    color: rgba(255, 255, 255, 0.638);
+    background: #1e293b;
+    padding-top:2px;
+    margin-bottom:10px;
+    padding-bottom:20px;
+}
+
+header .col nav a{
+    color: rgba(255, 255, 255, 0.638);
+    margin:0 10px;
+    padding:10px;
+    text-decoration: none;
+}
+
+header .hamburger-nav {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding-left:15px;
+}
+
+/*---FOOTER---*/
+
+
+footer {
+    background: #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    font-size: 13px;
+    position: static;
+    margin-top: auto;
+    padding: 15px 0;
+    width: 100%;
+}
+
+/*--FORM---*/
+
+/*form*/
+.container-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;       
+}
+
+/*label and input*/
+.container-form .container {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom:20px;
+    margin-right:15px;
+}
+
+/*label*/
+.container-form .container label {
+    margin-bottom:10px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left:10px;
+}
+
+/*input*/
+.container-form .container input[type="text"],
+.container-form .container input[type="date"],
+.container-form .container select {
+    color: black;
+    font-size: 14px;
+    background-color: rgba(255, 255, 255, 0.252);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-left:10px;
+}
+
+/* black color for placeholders */
+.container-form .container input::placeholder {
+    color: black;
+}
+
+
+/*---SUBMIT BUTTON OF FORM---*/
+
+.container-form .submit {
+    grid-column:1 / -1;
+    width: 100%;
+    text-align: center;
+    margin-top: 25px; 
+}
+
+.container-form .btn-enter {
+    display:inline-block;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 60px;
+    font-size: 14px;
+    cursor: pointer;
+    transition:1s;
+    margin-right:15px;
+}
+
+/* Hover effect in submit button*/
+.container-form .btn-enter:hover {
+    opacity:0.8;
+    transition: 1s;
+}
+
+
+/*---ΤΑΒLΕ---*/
+
+table {
+    display: flex;
+    justify-content: center;
+    border-collapse: collapse;
+    margin-bottom:30px;        
+}
+
+table th, table td {
+    padding: 10px 10px ; 
+    text-align: center ;
+    border: #1e293b solid 1px;
+    background-color:rgba(42, 42, 74, 0.626);
+    color: white;       
+}
+
+table th{
+    font-weight:bold;
+    background-color: rgba(0, 0, 0, 0.426);
+
+}
+
+
